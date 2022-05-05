@@ -1,8 +1,12 @@
-Welcome to the 2WDA_FinTech_Project wiki!
+## 참고자료
+파이썬 자료구조 익히기
+https://wikidocs.net/21813](https://wikidocs.net/21813
 
-# 테스용으로 만든 페이지
+웹 스크랩핑(1)
+* https://wikidocs.net/21878](https://wikidocs.net/21878
 
-## 글자 크기 맞겠지?
-### ㅇㅇㅇ
+웹 스크랩핑(2)
+* https://wikidocs.net/21879](https://wikidocs.net/21879
 
-^ㅇㄹㅇㄹㅇ  /232
+pandas series
+https://wikidocs.net/21880
