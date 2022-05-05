@@ -1,3 +1,1 @@
-#백준
-*[BOJ] 4673(셀프 넘버)/S5/
-*https://www.acmicpc.net/problem/4673
+여기는 댓글 적는 곳이네여
