@@ -15,3 +15,6 @@ https://blog.naver.com/hansoo0724/222672719427
 DB연동- SELECT
 
 https://blog.naver.com/hansoo0724/222664610648
+
+https://blog.naver.com/jeon930429/222696410738
+머신러닝과 파이썬
