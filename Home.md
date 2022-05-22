@@ -3,10 +3,10 @@
 https://wikidocs.net/21813](https://wikidocs.net/21813
 
 웹 스크랩핑(1)
-* https://wikidocs.net/21878](https://wikidocs.net/21878
+* [https://wikidocs.net/21878](https://wikidocs.net/21878)
 
 웹 스크랩핑(2)
-* https://wikidocs.net/21879](https://wikidocs.net/21879
+* [https://wikidocs.net/21879](https://wikidocs.net/21879)
 
 pandas series
 https://wikidocs.net/21880
